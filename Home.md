@@ -1,5 +1,5 @@
-### Welcome to the IRC-Bot-Project wiki!
+# Welcome to the IRC-Bot-Project wiki!
 
 
-# Bots:
+### Bots:
 * Log Bot
