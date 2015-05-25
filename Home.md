@@ -3,3 +3,5 @@
 
 ### Bots:
 * Log Bot
+* Update Bot
+* Interpreter Bot
