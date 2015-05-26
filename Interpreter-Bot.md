@@ -1,17 +1,14 @@
 # Interpreter Bot
 
 TODO: add description
-***
 
-###Description
+## Description
 ...
-***
 
-### Start
+## Start
 siehe → [Start Script](https://github.com/HPI-SWA-Teaching/SWT15-Project-02/wiki/Start-Script)
-***
 
-### Commands
+## Commands
 * `!interpreterbot {transcript | return | transcriptreturn} code <code>`
 * `!interpreterbot next`
 * `!interpreterbot resize [linecount <number>] [charcount <number>]`
