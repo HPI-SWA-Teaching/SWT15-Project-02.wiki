@@ -1,6 +1,6 @@
 # Interpreter Bot
 
-TODO: add content
+TODO: add description
 ***
 
 ###Description
