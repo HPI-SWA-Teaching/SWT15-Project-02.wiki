@@ -23,3 +23,8 @@ Explanation of options:
 * `resize` or `re` or `rs` : Changes line and/or character limits for output.
 * `linecount` or `lc` : Changes the line limit.
 * `charcount` or `cc` : Changes the character limit.
+
+Initiale values:
+
+* `linecount` : 5
+* `charcount` : 140
