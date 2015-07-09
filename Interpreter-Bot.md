@@ -24,7 +24,7 @@ Explanation of options:
 * `linecount` or `lc` : Changes the line limit.
 * `charcount` or `cc` : Changes the character limit.
 
-Initiale values:
+Initial values:
 
 * `linecount` : 5
 * `charcount` : 140
