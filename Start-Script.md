@@ -5,9 +5,11 @@ Execute the following code (e.g. in the Workspace) to start a Log Bot:
 new start script:
 
 `bot := InterpreterBot startWithServer: 'chat.freenode.net' port: 6666 nick: 'InterpreterBot' channel: '#squirc'.`
+
 `bot enableFloodProtectionWaiting.`
 
 `"If you want to use time-to-live:"`
+
 `[`
 `(Delay forSeconds: 120) wait.`
 `bot disconnect.`
